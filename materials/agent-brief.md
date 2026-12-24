@@ -75,7 +75,7 @@ component to fit.
   `#EEF2F8` navy-50 · `#16213A` ink · `#4E5A75` muted · `#C9D2E2` faint · `#DCE3EE` hairline ·
   `#A8570B` amber · `#8A4409` amber-ink · `#FBEEDC` amber-50 · `#FFFFFF` white ·
   `#991B1B` `#FEF2F2` `#FCA5A5` universal reds (only for a wrong-way panel).
-- NEVER the word "draw" or "draws". Say what happens: "decided by row order",
+- Describe chance in plain words. Say what happens: "decided by row order",
   "arbitrary", "a random draw". Phoebe's rule for every course, 2026-09-24.
 - Chinese terms: default to the English word. When the Chinese is genuinely the name, write
   `中文 (English)` with the translation in brackets after it, on EVERY occurrence. Grep
